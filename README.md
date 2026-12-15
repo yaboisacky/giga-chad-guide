@@ -2,7 +2,7 @@
 
 A free workout, meal plan and calorie tracking app for your phone. It sets your calories, macros, meal portions and workouts for your body and goals, then walks you through every workout with a rest timer.
 
-**Open the app:** https://yaboisacky.github.io/giga-chad-guide/
+**Open the app:** https://yaboisacky.github.io/giga-chad-guide/ (the app has the full guide built in, under Settings > App guide)
 
 ---
 
@@ -131,7 +131,7 @@ The app has five tabs along the bottom.
 Want your own version to change? It's free on GitHub Pages:
 
 1. Make a free account at github.com.
-2. Create a new **public** repository (for example `giga-chad`).
+2. Create a new **public** repository (for example `giga-chad-guide`).
 3. Tap **Add file**, then **Upload files**, and upload every file from this folder.
 4. Go to **Settings**, then **Pages**, set **Branch** to **main** and **/(root)**, and tap **Save**.
 5. After a minute or two, your link shows at the top of that page.
