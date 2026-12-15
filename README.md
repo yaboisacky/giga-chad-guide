@@ -2,7 +2,7 @@
 
 A free workout, meal plan and calorie tracking app for your phone. It sets your calories, macros, meal portions and workouts for your body and goals, then walks you through every workout with a rest timer.
 
-**Open the app:** https://YOUR-USERNAME.github.io/giga-chad/
+**Open the app:** https://yaboisacky.github.io/giga-chad-guide/
 
 ---
 
