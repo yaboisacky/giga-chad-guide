@@ -32,6 +32,7 @@ The app asks a few questions the first time you open it:
 2. **About you:** sex, age, height and weight. These are used to work out how many calories you burn.
 3. **Your days:** how active you are outside the gym, how much lifting experience you have, and any injuries or problem areas.
 4. **Your goals:** pick one weight goal (lose fat fast, lose fat steadily, keep your weight, or gain slowly), plus anything else you want (build muscle, get stronger, joint health).
+5. **Food preferences:** tap any allergies and any foods you don't like, or type them in. Meals that contain them are swapped for ones that don't, and they're left off your shopping list.
 
 It then shows **your plan**: daily calories, protein, carbs and fat, how your meals are sized, and how your workouts are set up. Tap **Start**.
 
@@ -54,7 +55,7 @@ The app has five tabs along the bottom.
 - **Your foods:** anything you scan or add gets saved as a button so you can log it again with one tap.
 
 ### Meals
-- Four meal weeks (A, B, C and D) that rotate, so you don't eat the same thing every week.
+- Six meal weeks (A to F) that rotate, so you don't eat the same thing every week. Tap a letter at the top to look at any week.
 - Tap any meal to see its ingredients and steps. Portions are already sized for your goals.
 - Tap **Start cooking** for a step-by-step cook mode with big text and built-in timers.
 - Batch-cooked lunches are set to the right number of servings. Use **+** and **-** to change it.
@@ -85,6 +86,7 @@ The app has five tabs along the bottom.
 ### Settings (gear icon, top right)
 - Change your name, color, calories and macros, or meal portion size.
 - **Redo my setup** if your weight or goals change.
+- **Food preferences and allergies** to change which foods are kept out of your meals.
 - **Show the tutorial** to replay the tour.
 - **Back up** and **Restore** your data (see below).
 - **Reset all data** to delete everything and start over from setup.
