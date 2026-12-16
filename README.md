@@ -116,7 +116,7 @@ The app has five tabs along the bottom.
 
 ## Please read
 
-- Calorie and macro numbers are **estimates** based on standard formulas. If your weight isn't changing the way you expect after 2 weeks, adjust your calories by about 200 in Settings.
+- Calorie and macro numbers are **estimates** based on standard formulas. Weigh in a few times a week: if your weight stalls or moves too fast for 2 to 3 weeks, the app suggests a 150-calorie change on the Today tab that you can apply or skip.
 - This app is **not medical advice**. Check with a doctor before starting a new diet or exercise program, especially if you have an injury, a health condition or take medication.
 - If an exercise causes sharp pain, pinching, numbness or tingling, stop that exercise. Use **Edit day** to swap it for something else.
 
