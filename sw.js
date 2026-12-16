@@ -1,5 +1,5 @@
 // Offline support: keeps the app working without signal at the gym.
-const CACHE = 'giga-chad-v13';
+const CACHE = 'giga-chad-v14';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './zxing.min.js', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)));
