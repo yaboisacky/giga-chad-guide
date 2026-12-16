@@ -30,7 +30,7 @@ The app asks a few questions the first time you open it:
 
 1. **Your name and favorite color.** The whole app changes to your color, and you can see a preview.
 2. **About you:** sex, age, height and weight. These are used to work out how many calories you burn.
-3. **Your days:** how active you are outside the gym and how much lifting experience you have.
+3. **Your days:** how active you are outside the gym, how much lifting experience you have, and any injuries or problem areas.
 4. **Your goals:** pick one weight goal (lose fat fast, lose fat steadily, keep your weight, or gain slowly), plus anything else you want (build muscle, get stronger, joint health).
 
 It then shows **your plan**: daily calories, protein, carbs and fat, how your meals are sized, and how your workouts are set up. Tap **Start**.
@@ -64,10 +64,11 @@ The app has five tabs along the bottom.
 - Check items off as you shop. Tap **Clear checks** to start fresh next week.
 
 ### Train
-- A 5-day program (Monday to Friday), built to be easy on the shoulders.
+- A 5-day program, adjusted for any injuries you tell it about during setup (shoulders, knees, lower back, hips, wrists or elbows).
+- Workouts go in order. The app keeps you on the next workout until you finish it, so a missed day never skips one.
 - Tap **Start workout** for workout mode. It walks you through:
   1. Your warm-up walk
-  2. Shoulder prep exercises
+  2. A warm-up (shoulder prep if you have shoulder problems, a general warm-up if not)
   3. Every set, one at a time. Enter your weight and reps, then tap **Set done**. A rest timer starts and **beeps** when it's time for your next set.
   4. Bike intervals on some days
 - Every exercise has a **drawing** showing how to do it, step-by-step instructions and a link to a demo video.
@@ -79,12 +80,14 @@ The app has five tabs along the bottom.
 - **Body weight:** weigh in each morning. The chart shows your 7-day average against your target rate, and tells you if you're on track.
 - **Lifts:** pick any exercise to see your history and a chart of your progress.
 - **Calories:** your last 7 days at a glance.
+- **Weekly report:** every Sunday at 9 am a new report is ready: which workouts you finished and on which days, your calories and protein, and what you ate each day. Open past weeks with the arrows.
 
 ### Settings (gear icon, top right)
 - Change your name, color, calories and macros, or meal portion size.
 - **Redo my setup** if your weight or goals change.
 - **Show the tutorial** to replay the tour.
 - **Back up** and **Restore** your data (see below).
+- **Reset all data** to delete everything and start over from setup.
 
 ---
 
